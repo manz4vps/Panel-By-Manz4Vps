@@ -1,1 +1,1 @@
-PANEL_URL="http://sg-sgp06.altare.global:26413"
+PANEL_URL="http://sg-sgp05.altare.global:27412"
