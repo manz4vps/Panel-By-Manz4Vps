@@ -1,1 +1,1 @@
-PANEL_URL=sg-sgp05.altare.global:25051
+PANEL_URL=159.223.72.255:26043/
