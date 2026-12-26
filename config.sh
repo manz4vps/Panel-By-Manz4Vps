@@ -1,1 +1,1 @@
-PANEL_URL=sg-sgp08.altare.global:37311
+PANEL_URL=sg-sgp10.altare.global:26270
